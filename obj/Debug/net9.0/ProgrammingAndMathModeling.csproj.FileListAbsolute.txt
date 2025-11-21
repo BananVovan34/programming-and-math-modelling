@@ -1,0 +1,14 @@
+E:\study\ProgrammingAndMathModeling\bin\Debug\net9.0\ProgrammingAndMathModeling.exe
+E:\study\ProgrammingAndMathModeling\bin\Debug\net9.0\ProgrammingAndMathModeling.deps.json
+E:\study\ProgrammingAndMathModeling\bin\Debug\net9.0\ProgrammingAndMathModeling.runtimeconfig.json
+E:\study\ProgrammingAndMathModeling\bin\Debug\net9.0\ProgrammingAndMathModeling.dll
+E:\study\ProgrammingAndMathModeling\bin\Debug\net9.0\ProgrammingAndMathModeling.pdb
+E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\ProgrammingAndMathModeling.GeneratedMSBuildEditorConfig.editorconfig
+E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\ProgrammingAndMathModeling.AssemblyInfoInputs.cache
+E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\ProgrammingAndMathModeling.AssemblyInfo.cs
+E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\ProgrammingAndMathModeling.csproj.CoreCompileInputs.cache
+E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\ProgrammingAndMathModeling.dll
+E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\refint\ProgrammingAndMathModeling.dll
+E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\ProgrammingAndMathModeling.pdb
+E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\ProgrammingAndMathModeling.genruntimeconfig.cache
+E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\ref\ProgrammingAndMathModeling.dll
