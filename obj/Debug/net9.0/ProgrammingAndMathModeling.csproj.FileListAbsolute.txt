@@ -12,3 +12,4 @@ E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\refint\ProgrammingAndMathMo
 E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\ProgrammingAndMathModeling.pdb
 E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\ProgrammingAndMathModeling.genruntimeconfig.cache
 E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\ref\ProgrammingAndMathModeling.dll
+E:\study\ProgrammingAndMathModeling\obj\Debug\net9.0\ProgrammingAndMathModeling.sourcelink.json

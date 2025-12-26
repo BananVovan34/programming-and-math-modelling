@@ -2,11 +2,11 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from matplotlib.animation import FuncAnimation
 
-# Загружаем данные
-data = pd.read_csv("heat_variant7.csv")
+#data = pd.read_csv("heat_variant7.csv")
+data = pd.read_csv("heat_nonlinear__variant7.csv")
+#data = pd.read_csv("heat_nonlinear_variant7.csv")
 x = data["x"]
 
-# Временные срезы (все колонки кроме x)
 times = data.columns[1:]
 
 fig, ax = plt.subplots()
